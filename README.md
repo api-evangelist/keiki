@@ -64,5 +64,154 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Keiki is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://onkeiki.com
+Keiki provides an agent layer that integrates with iMessage and WhatsApp, enabling businesses to embed conversational agents directly into messaging apps. The platform supports building, deploying, and managing agents that can handle conversations, process payments via Apple Pay, and approve actions with Face ID, all within the chat thread. It aims to streamline customer interactions, automate workflows, and centralize team inboxes across popular messaging channels.
+
+**Areas:** Messaging · Agents · Automation · Payments · iOS
+
+## Keiki on APIs.io
+
+Everything profiled for Keiki is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/keiki/](https://apis.io/providers/keiki/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [Keiki Anthropic compatibility API](https://apis.io/apis/keiki/keiki-anthropic-compatibility-api/) — Use an enabled Keiki agent through the Anthropic Messages API shape.
+- [Keiki Developer API](https://apis.io/apis/keiki/keiki-developer-api/) — The Developer API from Keiki, for developer.
+- [Keiki Messaging API](https://apis.io/apis/keiki/keiki-messaging-api/) — The Messaging API from Keiki, for messaging.
+- [Keiki OpenAI compatibility API](https://apis.io/apis/keiki/keiki-openai-compatibility-api/) — Use an enabled Keiki agent as an OpenAI model.
+- [Keiki Partner deployments API](https://apis.io/apis/keiki/keiki-partner-deployments-api/) — The Partner deployments API from Keiki, for partner deployments.
+- [Keiki Skills API](https://apis.io/apis/keiki/keiki-skills-api/) — The Skills API from Keiki, for skills.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Keiki Webhooks](https://apis.io/asyncapis/keiki/keiki-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Keiki Agentic Access](https://apis.io/agentic-access/keiki/keiki-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AgentModel](https://apis.io/schemas/keiki/keiki-agent-model/)
+- [AnthropicMessageRequest](https://apis.io/schemas/keiki/keiki-anthropic-message-request/)
+- [AnthropicMessageResponse](https://apis.io/schemas/keiki/keiki-anthropic-message-response/)
+- [AnthropicTokenCountRequest](https://apis.io/schemas/keiki/keiki-anthropic-token-count-request/)
+- [ChatCompletionRequest](https://apis.io/schemas/keiki/keiki-chat-completion-request/)
+- [ChatCompletionResponse](https://apis.io/schemas/keiki/keiki-chat-completion-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Keiki Context](https://apis.io/jsonld/keiki/keiki-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Keiki API Rules](https://apis.io/rules/keiki/keiki-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Keiki Authentication](https://apis.io/security/keiki/keiki-authentication/)
+- [Keiki Domain Security](https://apis.io/security/keiki/keiki-domain-security/)
+- [Keiki Trust Center](https://apis.io/security/keiki/keiki-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Keiki Plans Pricing](https://apis.io/plans/keiki/keiki-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://onkeiki.com)
+- [Documentation](https://onkeiki.com/docs)
+- [API reference](https://onkeiki.com/openapi.json)
+- [Pricing](https://onkeiki.com/pricing)
+- [Sign up](https://onkeiki.com/signup)
+- [Support](https://onkeiki.com/status)
+- [Blog](https://onkeiki.com/blog)
+- [Security](https://onkeiki.com/security)
+- [Compliance](https://onkeiki.com/security)
+- [Terms of service](https://onkeiki.com/terms)
+- [Privacy policy](https://onkeiki.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 68.7** — exemplar · rubric 0.42.1 · scored 2026-12-18
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 72.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 66.7 |
+| Access clarity | 71.9 |
+
+**Agent readiness 67.0** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | half (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 26.4** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/keiki/](https://apis.io/providers/keiki/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Keiki: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/keiki/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
